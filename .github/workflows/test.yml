@@ -10,6 +10,8 @@ jobs:
         exclude:
           - os: macos-latest
             python: '3.8'
+          - os: ubuntu-latest
+            python: '3.8'   # no longer available on the current Ubuntu runner image
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v5
