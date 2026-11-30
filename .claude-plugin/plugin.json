@@ -1,0 +1,10 @@
+{
+  "name": "token-doctor",
+  "version": "0.1.0",
+  "description": "Find out where your Claude Code tokens really go, and stop the waste: a diagnosis from your own sessions, a read guard for lockfiles and huge files, and squeezed build/test output with the full log kept. 100% local.",
+  "author": { "name": "Chokricheikh" },
+  "homepage": "https://github.com/Chokricheikh/token-doctor",
+  "repository": "https://github.com/Chokricheikh/token-doctor",
+  "license": "MIT",
+  "keywords": ["claude-code", "tokens", "cost", "context", "usage", "hooks", "optimization"]
+}

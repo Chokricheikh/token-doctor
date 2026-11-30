@@ -1,0 +1,7 @@
+{
+  "name": "token-doctor",
+  "owner": { "name": "Chokricheikh" },
+  "plugins": [
+    { "name": "token-doctor", "source": "./", "description": "Find out where your Claude Code tokens really go, and stop the waste. 100% local." }
+  ]
+}
