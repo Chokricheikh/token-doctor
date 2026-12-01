@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Chokricheikh
+# token-doctor - https://github.com/Chokricheikh/token-doctor
+
 """token-doctor: find out where your Claude Code tokens go, and stop the waste.
 
 Commands:

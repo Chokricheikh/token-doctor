@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Chokricheikh
+# token-doctor - https://github.com/Chokricheikh/token-doctor
+
 """Tests for token-doctor: hooks are run as real subprocesses with JSON on stdin, like Claude Code does."""
 import json
 import os

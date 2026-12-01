@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Chokricheikh
+# token-doctor - https://github.com/Chokricheikh/token-doctor
+#
 # Run tokendoctor.py with a Python 3.8+. The interpreter is found once and cached, because the
 # hooks run on every Bash and Read call and must stay fast. Without Python, hooks do nothing.
 # Compatible with bash 3.2 (macOS).
