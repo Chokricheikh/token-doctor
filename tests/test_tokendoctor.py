@@ -173,6 +173,12 @@ class GuardRead(Base):
         self.write(".token-doctor", "read_guard=off\n")
         self.assertIsNone(self.read(self.write("go.sum", "x\n")))
 
+    def test_big_images_and_pdfs_allowed(self):
+        # Read shows images/PDFs as media: their byte size says nothing about tokens (regression: a 5 MB
+        # screenshot was blocked as "1.2M tokens").
+        for name in ("shot.png", "photo.JPG", "spec.pdf"):
+            self.assertIsNone(self.read(self.write(name, "x" * 600000)), name)
+
     def test_missing_file_allowed(self):
         self.assertIsNone(self.read(os.path.join(self.proj, "nope.lock")))
 

@@ -21,6 +21,7 @@ case "${1:-}" in
       name="${f##*[/\\]}"
       shopt -s nocasematch
       case "$name" in
+        *.png|*.jpg|*.jpeg|*.gif|*.webp|*.bmp|*.ico|*.svg|*.pdf) exit 0 ;;   # read as media, not text
         *.lock|*lock.json|*lock.yaml|*.lockfile|go.sum|bun.lockb|*.min.js|*.min.css|*.min.mjs|*.map|*.bundle.js|*.chunk.js) ;;
         *) # only big files are left to check
            size=$({ wc -c <"$f"; } 2>/dev/null)

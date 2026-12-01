@@ -33,6 +33,7 @@ CHARS_PER_TOKEN = 4.0  # standard rough estimate for code and logs
 LOCKFILES = {"package-lock.json", "yarn.lock", "pnpm-lock.yaml", "bun.lockb", "bun.lock", "cargo.lock", "poetry.lock",
              "pipfile.lock", "uv.lock", "composer.lock", "gemfile.lock", "go.sum", "packages.lock.json", "podfile.lock",
              "pubspec.lock", "mix.lock", "flake.lock", "gradle.lockfile"}
+MEDIA_RE = re.compile(r"\.(png|jpe?g|gif|webp|bmp|ico|svg|pdf)$", re.I)
 MINIFIED_RE = re.compile(r"\.(min\.(js|css|mjs)|bundle\.js|chunk\.js|map)$", re.I)
 GENERATED_DIR_RE = re.compile(r"(^|[\\/])(node_modules|dist|\.next|\.nuxt|out|coverage|__pycache__|\.venv|venv|vendor|"
                               r"target[\\/](debug|release)|bin[\\/](Debug|Release)|obj)([\\/]|$)")
@@ -123,6 +124,8 @@ def read_block_reason(path, offset, limit, cfg):
         if fnmatch.fnmatch(rel, pat) or fnmatch.fnmatch(os.path.basename(path), pat) or fnmatch.fnmatch(rel, "*/" + pat):
             return None
     if limit:  # a targeted read is always fine
+        return None
+    if MEDIA_RE.search(path):  # images and PDFs are read as media, not as text: their byte size says nothing about tokens
         return None
     size = os.path.getsize(path)
     name = os.path.basename(path).lower()
