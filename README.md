@@ -123,7 +123,7 @@ git, bash and Python 3.8+ (standard library only). Works on Windows, macOS and L
 
 ## Also by the same author
 
-[done-gate](https://github.com/Chokricheikh/done-gate) · [cpp-kit](https://github.com/Chokricheikh/cpp-kit) · [perf-gate](https://github.com/Chokricheikh/perf-gate) · [ai-cpp-kit](https://github.com/Chokricheikh/ai-cpp-kit)
+[done-gate](https://github.com/Chokricheikh/done-gate) · [cpp-kit](https://github.com/Chokricheikh/cpp-kit) · [perf-gate](https://github.com/Chokricheikh/perf-gate) · [ai-cpp-kit](https://github.com/Chokricheikh/ai-cpp-kit) · [llmtap](https://github.com/Chokricheikh/llmtap)
 
 ## License
 
